@@ -1,0 +1,377 @@
+{
+  "format_version": 1,
+  "version": 8,
+  "fields": {
+    "child1": {
+      "type": "group",
+      "label": "Child 1",
+      "description": "The name of the first child on the display, and minutes to give or take.",
+      "fields": {
+        "name": {
+          "type": "string",
+          "label": "Name",
+          "description": "Up to 12 letters. Empty: Kid 1.",
+          "max_length": 12,
+          "default": ""
+        },
+        "add": {
+          "type": "enum",
+          "label": "Minutes",
+          "description": "Pick an amount: the bar adds or takes it once, within a few seconds, and shows it. To give the same again, pick None, then the amount.",
+          "default": "0",
+          "options": [
+            {
+              "value": "0",
+              "label": "None"
+            },
+            {
+              "value": "5",
+              "label": "Add 5"
+            },
+            {
+              "value": "10",
+              "label": "Add 10"
+            },
+            {
+              "value": "15",
+              "label": "Add 15"
+            },
+            {
+              "value": "30",
+              "label": "Add 30"
+            },
+            {
+              "value": "60",
+              "label": "Add 60"
+            },
+            {
+              "value": "-5",
+              "label": "Take 5"
+            },
+            {
+              "value": "-10",
+              "label": "Take 10"
+            },
+            {
+              "value": "-15",
+              "label": "Take 15"
+            },
+            {
+              "value": "-30",
+              "label": "Take 30"
+            }
+          ]
+        }
+      }
+    },
+    "child2": {
+      "type": "group",
+      "label": "Child 2",
+      "description": "The name of the second child on the display, and minutes to give or take.",
+      "fields": {
+        "name": {
+          "type": "string",
+          "label": "Name",
+          "description": "Up to 12 letters. Empty: Kid 2.",
+          "max_length": 12,
+          "default": ""
+        },
+        "add": {
+          "type": "enum",
+          "label": "Minutes",
+          "description": "Pick an amount: the bar adds or takes it once, within a few seconds, and shows it. To give the same again, pick None, then the amount.",
+          "default": "0",
+          "options": [
+            {
+              "value": "0",
+              "label": "None"
+            },
+            {
+              "value": "5",
+              "label": "Add 5"
+            },
+            {
+              "value": "10",
+              "label": "Add 10"
+            },
+            {
+              "value": "15",
+              "label": "Add 15"
+            },
+            {
+              "value": "30",
+              "label": "Add 30"
+            },
+            {
+              "value": "60",
+              "label": "Add 60"
+            },
+            {
+              "value": "-5",
+              "label": "Take 5"
+            },
+            {
+              "value": "-10",
+              "label": "Take 10"
+            },
+            {
+              "value": "-15",
+              "label": "Take 15"
+            },
+            {
+              "value": "-30",
+              "label": "Take 30"
+            }
+          ]
+        }
+      }
+    },
+    "child3": {
+      "type": "group",
+      "label": "Child 3",
+      "description": "The name of the third child on the display, and minutes to give or take.",
+      "fields": {
+        "name": {
+          "type": "string",
+          "label": "Name",
+          "description": "Up to 12 letters. Empty: Kid 3.",
+          "max_length": 12,
+          "default": ""
+        },
+        "add": {
+          "type": "enum",
+          "label": "Minutes",
+          "description": "Pick an amount: the bar adds or takes it once, within a few seconds, and shows it. To give the same again, pick None, then the amount.",
+          "default": "0",
+          "options": [
+            {
+              "value": "0",
+              "label": "None"
+            },
+            {
+              "value": "5",
+              "label": "Add 5"
+            },
+            {
+              "value": "10",
+              "label": "Add 10"
+            },
+            {
+              "value": "15",
+              "label": "Add 15"
+            },
+            {
+              "value": "30",
+              "label": "Add 30"
+            },
+            {
+              "value": "60",
+              "label": "Add 60"
+            },
+            {
+              "value": "-5",
+              "label": "Take 5"
+            },
+            {
+              "value": "-10",
+              "label": "Take 10"
+            },
+            {
+              "value": "-15",
+              "label": "Take 15"
+            },
+            {
+              "value": "-30",
+              "label": "Take 30"
+            }
+          ]
+        }
+      }
+    },
+    "child4": {
+      "type": "group",
+      "label": "Child 4",
+      "description": "The name of the fourth child on the display, and minutes to give or take.",
+      "fields": {
+        "name": {
+          "type": "string",
+          "label": "Name",
+          "description": "Up to 12 letters. Empty: Kid 4.",
+          "max_length": 12,
+          "default": ""
+        },
+        "add": {
+          "type": "enum",
+          "label": "Minutes",
+          "description": "Pick an amount: the bar adds or takes it once, within a few seconds, and shows it. To give the same again, pick None, then the amount.",
+          "default": "0",
+          "options": [
+            {
+              "value": "0",
+              "label": "None"
+            },
+            {
+              "value": "5",
+              "label": "Add 5"
+            },
+            {
+              "value": "10",
+              "label": "Add 10"
+            },
+            {
+              "value": "15",
+              "label": "Add 15"
+            },
+            {
+              "value": "30",
+              "label": "Add 30"
+            },
+            {
+              "value": "60",
+              "label": "Add 60"
+            },
+            {
+              "value": "-5",
+              "label": "Take 5"
+            },
+            {
+              "value": "-10",
+              "label": "Take 10"
+            },
+            {
+              "value": "-15",
+              "label": "Take 15"
+            },
+            {
+              "value": "-30",
+              "label": "Take 30"
+            }
+          ]
+        }
+      }
+    },
+    "children": {
+      "type": "integer",
+      "label": "Children shown",
+      "description": "How many children the display shows, from 1 to 4.",
+      "default": 2,
+      "min": 1,
+      "max": 4
+    },
+    "daily": {
+      "type": "integer",
+      "label": "Daily minutes",
+      "description": "Given to every child at the start of each day, the way Each day says. 0 is off.",
+      "default": 0,
+      "min": 0,
+      "max": 600
+    },
+    "dailymode": {
+      "type": "enum",
+      "label": "Each day",
+      "description": "Top up: each bank is filled up to the daily minutes, so unused time does not pile up. Add: the daily minutes are added on top of what is left.",
+      "default": "top",
+      "options": [
+        {
+          "value": "top",
+          "label": "Top up"
+        },
+        {
+          "value": "add",
+          "label": "Add"
+        }
+      ]
+    },
+    "step": {
+      "type": "integer",
+      "label": "Wheel step",
+      "description": "Minutes one click of the wheel adds or takes.",
+      "default": 5,
+      "min": 1,
+      "max": 30
+    },
+    "bar": {
+      "type": "boolean",
+      "label": "Edit on the bar",
+      "description": "Off: minutes change only from this page, so the wheel can't add time.",
+      "default": true
+    },
+    "sounds": {
+      "type": "boolean",
+      "label": "Sounds",
+      "description": "Button and feedback sounds. The alarm always rings when a child's time is up, at the bar's own volume.",
+      "default": true
+    },
+    "everyone": {
+      "type": "enum",
+      "label": "Everyone",
+      "description": "Minutes for every child shown: the bar adds or takes them once and shows it. To give the same again, pick None, then the amount.",
+      "default": "0",
+      "options": [
+        {
+          "value": "0",
+          "label": "None"
+        },
+        {
+          "value": "5",
+          "label": "Add 5"
+        },
+        {
+          "value": "10",
+          "label": "Add 10"
+        },
+        {
+          "value": "15",
+          "label": "Add 15"
+        },
+        {
+          "value": "30",
+          "label": "Add 30"
+        },
+        {
+          "value": "60",
+          "label": "Add 60"
+        },
+        {
+          "value": "-5",
+          "label": "Take 5"
+        },
+        {
+          "value": "-10",
+          "label": "Take 10"
+        },
+        {
+          "value": "-15",
+          "label": "Take 15"
+        },
+        {
+          "value": "-30",
+          "label": "Take 30"
+        }
+      ]
+    },
+    "reset": {
+      "type": "string",
+      "label": "Reset code",
+      "description": "Forgot the parent code? Type reset here: the code is removed and the banks open. To do it again later, change the text a little, for example reset 2.",
+      "max_length": 20,
+      "default": ""
+    },
+    "show_tips": {
+      "type": "enum",
+      "label": "Show tips",
+      "description": "Once: the tips show the first time the app opens. Always: they show every time it opens.",
+      "default": "once",
+      "options": [
+        {
+          "value": "once",
+          "label": "Once"
+        },
+        {
+          "value": "always",
+          "label": "Always"
+        }
+      ]
+    }
+  }
+}

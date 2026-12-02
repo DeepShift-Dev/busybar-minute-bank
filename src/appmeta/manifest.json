@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "io.github.deepshift-dev.minbank",
+  "name": "Minute Bank",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "description": "Screen time for kids: a bank of minutes per child, a parent code to change them, every clock at once, an alarm at zero.",
+  "author": "DeepShift-Dev",
+  "heap_size_kib": 128
+}
